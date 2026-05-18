@@ -1,0 +1,22 @@
+# Fișiere de configurare Visual Studio și istoric
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Folderele de compilare (Output)
+Debug/
+Release/
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+
+# Fișiere intermediare și executabile
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.out
+*.app
